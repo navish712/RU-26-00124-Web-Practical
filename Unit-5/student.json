@@ -1,0 +1,10 @@
+{
+  "about": "I am Navish Singh (RU-26-00124), a B.Tech AI & ML student at Rungta International Skills University, Bhilai. I am learning to build websites.",
+  "education": [
+    "B.Tech (AI & ML), Rungta International Skills University, 2026-27",
+    "Class 12: [School Name], [Board], [Year]",
+    "Class 10: [School Name], [Board], [Year]"
+  ],
+  "skills": ["HTML", "CSS", "JavaScript", "Python"],
+  "contact": ["Email: [your email]", "GitHub: [your GitHub profile link]", "Location: Bhilai, Chhattisgarh"]
+}
